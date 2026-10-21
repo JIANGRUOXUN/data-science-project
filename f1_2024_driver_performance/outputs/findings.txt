@@ -1,0 +1,8 @@
+F1 2024 DRIVER PERFORMANCE — GENERATED FINDINGS
+Race-result rows downloaded: 479
+Drivers represented: 24
+Top points scorer: Max Verstappen (399 points)
+Most wins: Max Verstappen (9 wins)
+Interpretation: points summarize season-long scoring, while average finish position describes finishing consistency only among results with a numeric classified position.
+Limitation: this analysis does not model car performance, qualifying pace, pit strategy, or race incidents.
+See outputs/f1_2024_driver_summary.csv and outputs/figures/ for generated results.
