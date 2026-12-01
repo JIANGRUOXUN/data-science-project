@@ -1,0 +1,5 @@
+# Shared dependencies for both analyses.
+# Python 3.10 or newer is required.
+pandas>=2.2,<4
+matplotlib>=3.8,<4
+requests>=2.31,<3
