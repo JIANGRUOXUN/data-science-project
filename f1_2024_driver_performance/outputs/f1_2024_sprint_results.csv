@@ -1,0 +1,121 @@
+season,round,race,date,driver_id,driver,code,constructor,grid,finish,points,status,fastest_lap_rank
+2024,5,Chinese Grand Prix,2024-04-21,max_verstappen,Max Verstappen,VER,Red Bull,4,1,8,Finished,1.0
+2024,5,Chinese Grand Prix,2024-04-21,hamilton,Lewis Hamilton,HAM,Mercedes,2,2,7,Finished,2.0
+2024,5,Chinese Grand Prix,2024-04-21,perez,Sergio Pérez,PER,Red Bull,6,3,6,Finished,7.0
+2024,5,Chinese Grand Prix,2024-04-21,leclerc,Charles Leclerc,LEC,Ferrari,7,4,5,Finished,6.0
+2024,5,Chinese Grand Prix,2024-04-21,sainz,Carlos Sainz,SAI,Ferrari,5,5,4,Finished,5.0
+2024,5,Chinese Grand Prix,2024-04-21,norris,Lando Norris,NOR,McLaren,1,6,3,Finished,4.0
+2024,5,Chinese Grand Prix,2024-04-21,piastri,Oscar Piastri,PIA,McLaren,8,7,2,Finished,8.0
+2024,5,Chinese Grand Prix,2024-04-21,russell,George Russell,RUS,Mercedes,11,8,1,Finished,10.0
+2024,5,Chinese Grand Prix,2024-04-21,zhou,Guanyu Zhou,ZHO,Sauber,10,9,0,Finished,9.0
+2024,5,Chinese Grand Prix,2024-04-21,kevin_magnussen,Kevin Magnussen,MAG,Haas F1 Team,12,10,0,Finished,13.0
+2024,5,Chinese Grand Prix,2024-04-21,ricciardo,Daniel Ricciardo,RIC,RB F1 Team,14,11,0,Finished,16.0
+2024,5,Chinese Grand Prix,2024-04-21,bottas,Valtteri Bottas,BOT,Sauber,9,12,0,Finished,14.0
+2024,5,Chinese Grand Prix,2024-04-21,ocon,Esteban Ocon,OCO,Alpine F1 Team,17,13,0,Finished,15.0
+2024,5,Chinese Grand Prix,2024-04-21,stroll,Lance Stroll,STR,Aston Martin,15,14,0,Finished,17.0
+2024,5,Chinese Grand Prix,2024-04-21,gasly,Pierre Gasly,GAS,Alpine F1 Team,16,15,0,Finished,11.0
+2024,5,Chinese Grand Prix,2024-04-21,tsunoda,Yuki Tsunoda,TSU,RB F1 Team,19,16,0,Finished,12.0
+2024,5,Chinese Grand Prix,2024-04-21,albon,Alexander Albon,ALB,Williams,18,17,0,Finished,19.0
+2024,5,Chinese Grand Prix,2024-04-21,sargeant,Logan Sargeant,SAR,Williams,20,18,0,Finished,20.0
+2024,5,Chinese Grand Prix,2024-04-21,hulkenberg,Nico Hülkenberg,HUL,Haas F1 Team,13,19,0,Finished,18.0
+2024,5,Chinese Grand Prix,2024-04-21,alonso,Fernando Alonso,ALO,Aston Martin,3,20,0,Retired,3.0
+2024,6,Miami Grand Prix,2024-05-05,max_verstappen,Max Verstappen,VER,Red Bull,1,1,8,Finished,1.0
+2024,6,Miami Grand Prix,2024-05-05,leclerc,Charles Leclerc,LEC,Ferrari,2,2,7,Finished,2.0
+2024,6,Miami Grand Prix,2024-05-05,perez,Sergio Pérez,PER,Red Bull,3,3,6,Finished,3.0
+2024,6,Miami Grand Prix,2024-05-05,ricciardo,Daniel Ricciardo,RIC,RB F1 Team,4,4,5,Finished,5.0
+2024,6,Miami Grand Prix,2024-05-05,sainz,Carlos Sainz,SAI,Ferrari,5,5,4,Finished,6.0
+2024,6,Miami Grand Prix,2024-05-05,piastri,Oscar Piastri,PIA,McLaren,6,6,3,Finished,4.0
+2024,6,Miami Grand Prix,2024-05-05,hulkenberg,Nico Hülkenberg,HUL,Haas F1 Team,10,7,2,Finished,9.0
+2024,6,Miami Grand Prix,2024-05-05,tsunoda,Yuki Tsunoda,TSU,RB F1 Team,15,8,1,Finished,8.0
+2024,6,Miami Grand Prix,2024-05-05,gasly,Pierre Gasly,GAS,Alpine F1 Team,16,9,0,Finished,12.0
+2024,6,Miami Grand Prix,2024-05-05,sargeant,Logan Sargeant,SAR,Williams,18,10,0,Finished,14.0
+2024,6,Miami Grand Prix,2024-05-05,zhou,Guanyu Zhou,ZHO,Sauber,17,11,0,Finished,11.0
+2024,6,Miami Grand Prix,2024-05-05,russell,George Russell,RUS,Mercedes,11,12,0,Finished,13.0
+2024,6,Miami Grand Prix,2024-05-05,albon,Alexander Albon,ALB,Williams,20,13,0,Finished,16.0
+2024,6,Miami Grand Prix,2024-05-05,bottas,Valtteri Bottas,BOT,Sauber,19,14,0,Finished,18.0
+2024,6,Miami Grand Prix,2024-05-05,ocon,Esteban Ocon,OCO,Alpine F1 Team,13,15,0,Finished,15.0
+2024,6,Miami Grand Prix,2024-05-05,hamilton,Lewis Hamilton,HAM,Mercedes,12,16,0,Finished,7.0
+2024,6,Miami Grand Prix,2024-05-05,alonso,Fernando Alonso,ALO,Aston Martin,8,17,0,Finished,17.0
+2024,6,Miami Grand Prix,2024-05-05,kevin_magnussen,Kevin Magnussen,MAG,Haas F1 Team,14,18,0,Finished,10.0
+2024,6,Miami Grand Prix,2024-05-05,stroll,Lance Stroll,STR,Aston Martin,7,19,0,Retired,
+2024,6,Miami Grand Prix,2024-05-05,norris,Lando Norris,NOR,McLaren,9,20,0,Retired,
+2024,11,Austrian Grand Prix,2024-06-30,max_verstappen,Max Verstappen,VER,Red Bull,1,1,8,Finished,3.0
+2024,11,Austrian Grand Prix,2024-06-30,piastri,Oscar Piastri,PIA,McLaren,3,2,7,Finished,2.0
+2024,11,Austrian Grand Prix,2024-06-30,norris,Lando Norris,NOR,McLaren,2,3,6,Finished,1.0
+2024,11,Austrian Grand Prix,2024-06-30,russell,George Russell,RUS,Mercedes,4,4,5,Finished,5.0
+2024,11,Austrian Grand Prix,2024-06-30,sainz,Carlos Sainz,SAI,Ferrari,5,5,4,Finished,4.0
+2024,11,Austrian Grand Prix,2024-06-30,hamilton,Lewis Hamilton,HAM,Mercedes,6,6,3,Finished,6.0
+2024,11,Austrian Grand Prix,2024-06-30,leclerc,Charles Leclerc,LEC,Ferrari,10,7,2,Finished,7.0
+2024,11,Austrian Grand Prix,2024-06-30,perez,Sergio Pérez,PER,Red Bull,7,8,1,Finished,8.0
+2024,11,Austrian Grand Prix,2024-06-30,kevin_magnussen,Kevin Magnussen,MAG,Haas F1 Team,11,9,0,Finished,9.0
+2024,11,Austrian Grand Prix,2024-06-30,stroll,Lance Stroll,STR,Aston Martin,12,10,0,Finished,12.0
+2024,11,Austrian Grand Prix,2024-06-30,ocon,Esteban Ocon,OCO,Alpine F1 Team,8,11,0,Finished,11.0
+2024,11,Austrian Grand Prix,2024-06-30,gasly,Pierre Gasly,GAS,Alpine F1 Team,9,12,0,Finished,10.0
+2024,11,Austrian Grand Prix,2024-06-30,tsunoda,Yuki Tsunoda,TSU,RB F1 Team,14,13,0,Finished,13.0
+2024,11,Austrian Grand Prix,2024-06-30,ricciardo,Daniel Ricciardo,RIC,RB F1 Team,16,14,0,Finished,15.0
+2024,11,Austrian Grand Prix,2024-06-30,alonso,Fernando Alonso,ALO,Aston Martin,13,15,0,Finished,14.0
+2024,11,Austrian Grand Prix,2024-06-30,sargeant,Logan Sargeant,SAR,Williams,15,16,0,Finished,16.0
+2024,11,Austrian Grand Prix,2024-06-30,albon,Alexander Albon,ALB,Williams,20,17,0,Finished,18.0
+2024,11,Austrian Grand Prix,2024-06-30,bottas,Valtteri Bottas,BOT,Sauber,18,18,0,Finished,19.0
+2024,11,Austrian Grand Prix,2024-06-30,hulkenberg,Nico Hülkenberg,HUL,Haas F1 Team,17,19,0,Finished,17.0
+2024,11,Austrian Grand Prix,2024-06-30,zhou,Guanyu Zhou,ZHO,Sauber,19,20,0,Finished,20.0
+2024,19,United States Grand Prix,2024-10-20,max_verstappen,Max Verstappen,VER,Red Bull,1,1,8,Finished,1.0
+2024,19,United States Grand Prix,2024-10-20,sainz,Carlos Sainz,SAI,Ferrari,5,2,7,Finished,2.0
+2024,19,United States Grand Prix,2024-10-20,norris,Lando Norris,NOR,McLaren,4,3,6,Finished,5.0
+2024,19,United States Grand Prix,2024-10-20,leclerc,Charles Leclerc,LEC,Ferrari,3,4,5,Finished,4.0
+2024,19,United States Grand Prix,2024-10-20,russell,George Russell,RUS,Mercedes,2,5,4,Finished,6.0
+2024,19,United States Grand Prix,2024-10-20,hamilton,Lewis Hamilton,HAM,Mercedes,7,6,3,Finished,7.0
+2024,19,United States Grand Prix,2024-10-20,kevin_magnussen,Kevin Magnussen,MAG,Haas F1 Team,8,7,2,Finished,9.0
+2024,19,United States Grand Prix,2024-10-20,hulkenberg,Nico Hülkenberg,HUL,Haas F1 Team,6,8,1,Finished,10.0
+2024,19,United States Grand Prix,2024-10-20,perez,Sergio Pérez,PER,Red Bull,11,9,0,Finished,8.0
+2024,19,United States Grand Prix,2024-10-20,piastri,Oscar Piastri,PIA,McLaren,16,10,0,Finished,3.0
+2024,19,United States Grand Prix,2024-10-20,tsunoda,Yuki Tsunoda,TSU,RB F1 Team,9,11,0,Finished,12.0
+2024,19,United States Grand Prix,2024-10-20,colapinto,Franco Colapinto,COL,Williams,10,12,0,Finished,16.0
+2024,19,United States Grand Prix,2024-10-20,stroll,Lance Stroll,STR,Aston Martin,13,13,0,Finished,18.0
+2024,19,United States Grand Prix,2024-10-20,gasly,Pierre Gasly,GAS,Alpine F1 Team,12,14,0,Finished,17.0
+2024,19,United States Grand Prix,2024-10-20,ocon,Esteban Ocon,OCO,Alpine F1 Team,17,15,0,Finished,11.0
+2024,19,United States Grand Prix,2024-10-20,lawson,Liam Lawson,LAW,RB F1 Team,15,16,0,Finished,14.0
+2024,19,United States Grand Prix,2024-10-20,albon,Alexander Albon,ALB,Williams,20,17,0,Finished,13.0
+2024,19,United States Grand Prix,2024-10-20,alonso,Fernando Alonso,ALO,Aston Martin,14,18,0,Finished,15.0
+2024,19,United States Grand Prix,2024-10-20,zhou,Guanyu Zhou,ZHO,Sauber,19,19,0,Finished,20.0
+2024,19,United States Grand Prix,2024-10-20,bottas,Valtteri Bottas,BOT,Sauber,18,20,0,Finished,19.0
+2024,21,São Paulo Grand Prix,2024-11-03,norris,Lando Norris,NOR,McLaren,2,1,8,Finished,6.0
+2024,21,São Paulo Grand Prix,2024-11-03,piastri,Oscar Piastri,PIA,McLaren,1,2,7,Finished,3.0
+2024,21,São Paulo Grand Prix,2024-11-03,leclerc,Charles Leclerc,LEC,Ferrari,3,3,6,Finished,5.0
+2024,21,São Paulo Grand Prix,2024-11-03,max_verstappen,Max Verstappen,VER,Red Bull,4,4,5,Finished,4.0
+2024,21,São Paulo Grand Prix,2024-11-03,sainz,Carlos Sainz,SAI,Ferrari,5,5,4,Finished,7.0
+2024,21,São Paulo Grand Prix,2024-11-03,russell,George Russell,RUS,Mercedes,6,6,3,Finished,8.0
+2024,21,São Paulo Grand Prix,2024-11-03,gasly,Pierre Gasly,GAS,Alpine F1 Team,7,7,2,Finished,9.0
+2024,21,São Paulo Grand Prix,2024-11-03,perez,Sergio Pérez,PER,Red Bull,13,8,1,Finished,1.0
+2024,21,São Paulo Grand Prix,2024-11-03,lawson,Liam Lawson,LAW,RB F1 Team,8,9,0,Finished,11.0
+2024,21,São Paulo Grand Prix,2024-11-03,albon,Alexander Albon,ALB,Williams,9,10,0,Finished,2.0
+2024,21,São Paulo Grand Prix,2024-11-03,hamilton,Lewis Hamilton,HAM,Mercedes,11,11,0,Finished,10.0
+2024,21,São Paulo Grand Prix,2024-11-03,colapinto,Franco Colapinto,COL,Williams,14,12,0,Finished,13.0
+2024,21,São Paulo Grand Prix,2024-11-03,ocon,Esteban Ocon,OCO,Alpine F1 Team,16,13,0,Finished,16.0
+2024,21,São Paulo Grand Prix,2024-11-03,bearman,Oliver Bearman,BEA,Haas F1 Team,10,14,0,Finished,17.0
+2024,21,São Paulo Grand Prix,2024-11-03,tsunoda,Yuki Tsunoda,TSU,RB F1 Team,17,15,0,Finished,14.0
+2024,21,São Paulo Grand Prix,2024-11-03,bottas,Valtteri Bottas,BOT,Sauber,15,16,0,Finished,12.0
+2024,21,São Paulo Grand Prix,2024-11-03,zhou,Guanyu Zhou,ZHO,Sauber,20,17,0,Finished,19.0
+2024,21,São Paulo Grand Prix,2024-11-03,alonso,Fernando Alonso,ALO,Aston Martin,18,18,0,Finished,18.0
+2024,21,São Paulo Grand Prix,2024-11-03,stroll,Lance Stroll,STR,Aston Martin,19,19,0,Finished,20.0
+2024,21,São Paulo Grand Prix,2024-11-03,hulkenberg,Nico Hülkenberg,HUL,Haas F1 Team,12,20,0,Retired,15.0
+2024,23,Qatar Grand Prix,2024-12-01,piastri,Oscar Piastri,PIA,McLaren,3,1,8,Finished,8.0
+2024,23,Qatar Grand Prix,2024-12-01,norris,Lando Norris,NOR,McLaren,1,2,7,Finished,4.0
+2024,23,Qatar Grand Prix,2024-12-01,russell,George Russell,RUS,Mercedes,2,3,6,Finished,6.0
+2024,23,Qatar Grand Prix,2024-12-01,sainz,Carlos Sainz,SAI,Ferrari,4,4,5,Finished,7.0
+2024,23,Qatar Grand Prix,2024-12-01,leclerc,Charles Leclerc,LEC,Ferrari,5,5,4,Finished,1.0
+2024,23,Qatar Grand Prix,2024-12-01,hamilton,Lewis Hamilton,HAM,Mercedes,7,6,3,Finished,5.0
+2024,23,Qatar Grand Prix,2024-12-01,hulkenberg,Nico Hülkenberg,HUL,Haas F1 Team,9,7,2,Finished,3.0
+2024,23,Qatar Grand Prix,2024-12-01,max_verstappen,Max Verstappen,VER,Red Bull,6,8,1,Finished,10.0
+2024,23,Qatar Grand Prix,2024-12-01,gasly,Pierre Gasly,GAS,Alpine F1 Team,8,9,0,Finished,12.0
+2024,23,Qatar Grand Prix,2024-12-01,kevin_magnussen,Kevin Magnussen,MAG,Haas F1 Team,15,10,0,Finished,9.0
+2024,23,Qatar Grand Prix,2024-12-01,alonso,Fernando Alonso,ALO,Aston Martin,11,11,0,Finished,2.0
+2024,23,Qatar Grand Prix,2024-12-01,bottas,Valtteri Bottas,BOT,Sauber,13,12,0,Finished,16.0
+2024,23,Qatar Grand Prix,2024-12-01,stroll,Lance Stroll,STR,Aston Martin,14,13,0,Finished,14.0
+2024,23,Qatar Grand Prix,2024-12-01,ocon,Esteban Ocon,OCO,Alpine F1 Team,17,14,0,Finished,17.0
+2024,23,Qatar Grand Prix,2024-12-01,albon,Alexander Albon,ALB,Williams,12,15,0,Finished,15.0
+2024,23,Qatar Grand Prix,2024-12-01,lawson,Liam Lawson,LAW,RB F1 Team,10,16,0,Finished,19.0
+2024,23,Qatar Grand Prix,2024-12-01,tsunoda,Yuki Tsunoda,TSU,RB F1 Team,16,17,0,Finished,20.0
+2024,23,Qatar Grand Prix,2024-12-01,colapinto,Franco Colapinto,COL,Williams,20,18,0,Finished,18.0
+2024,23,Qatar Grand Prix,2024-12-01,zhou,Guanyu Zhou,ZHO,Sauber,18,19,0,Finished,13.0
+2024,23,Qatar Grand Prix,2024-12-01,perez,Sergio Pérez,PER,Red Bull,19,20,0,Finished,11.0

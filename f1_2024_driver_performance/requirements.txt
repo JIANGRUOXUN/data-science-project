@@ -1,3 +1,5 @@
-pandas>=2.0
-matplotlib>=3.7
-requests>=2.31
+# Dependencies for the Formula 1 analysis.
+# Python 3.10 or newer is required.
+pandas>=2.2,<4
+matplotlib>=3.8,<4
+requests>=2.31,<3
